@@ -1,6 +1,6 @@
 Welcome to the cuwip-nyc.github.io wiki!
 
-# How to Edit this page
+# How to Edit this website
 
 All the main pages can be found in the main folder of the repository. 
 
