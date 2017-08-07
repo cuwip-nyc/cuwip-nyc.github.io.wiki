@@ -14,3 +14,6 @@ After that comes the content. If the page is just text and maybe an image, then 
 
 Don't edit anything in the `_site` folder. This is where the compiled site files live. Each page pulls the navigation and header files from the `include` folder. 
 
+## Style/CSS
+
+This page uses a Sass compiler to build CSS style sheets. If you want change colors of things the way to do it is most likely by editing the `_variables.scss` file. Then the css sheets will get rebuilt with that change. Don't edit the css files directly. 
